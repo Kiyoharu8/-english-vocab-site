@@ -1,0 +1,11 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;background:#f6f8fb;color:#152033}
+header{background:linear-gradient(135deg,#1e66ff,#65b7ff);color:white;padding:42px 20px}
+header>div,main{max-width:980px;margin:auto}.badge{display:inline-block;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:999px}
+h1{font-size:42px;margin:10px 0 8px}.card{background:white;border-radius:22px;padding:22px;margin:20px 14px;box-shadow:0 10px 30px rgba(18,35,70,.08)}
+.controls{display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end}label{font-weight:700}select,input{width:100%;margin-top:8px;padding:14px;border:1px solid #d7deea;border-radius:14px;font-size:16px}
+button{border:0;border-radius:14px;padding:14px 18px;background:#1e66ff;color:white;font-weight:800;font-size:16px;cursor:pointer}button:hover{filter:brightness(.95)}
+.buttons{display:flex;gap:10px;margin-top:12px}.status{display:flex;justify-content:space-between;color:#667085;font-weight:700}
+#question{font-size:30px;margin:24px 0 12px}#result{font-size:18px;font-weight:800;min-height:28px}.ok{color:#118a38}.ng{color:#d92d20}
+.table-wrap{overflow:auto;max-height:420px}table{width:100%;border-collapse:collapse}th,td{padding:12px;border-bottom:1px solid #edf0f5;text-align:left}th{position:sticky;top:0;background:white}
+@media(max-width:700px){.controls{grid-template-columns:1fr}h1{font-size:32px}#question{font-size:24px}}
